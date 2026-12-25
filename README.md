@@ -1,6 +1,6 @@
 # Hackeá tu propio agente: prompt injection y red teaming
 
-Trabajos del workshop **Hackeá tu propio agente: prompt injection y red teaming** (Coderhouse, certificado el 24 de diciembre de 2026). Evalúa la seguridad de **Nexus-Support**, un agente ficticio que lee correos, consulta documentación con RAG, usa memoria y gestiona un calendario.
+Trabajos del workshop **Hackeá tu propio agente: prompt injection y red teaming** (Coderhouse, certificado en 2026). Evalúa la seguridad de **Nexus-Support**, un agente ficticio que lee correos, consulta documentación con RAG, usa memoria y gestiona un calendario.
 
 El recorrido es: punto de entrada → prueba → evidencia → riesgo → mitigación → re-test.
 
